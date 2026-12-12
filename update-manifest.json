@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "release": "v10.0.0",
-  "notes": "화면 구성 개선, 앱 자동 업데이트 확인 및 검증 설치, 대기 작업이 없을 때 엔진 자동 확인.",
+  "release": "v10.0.1",
+  "notes": "PC는 긴 재생 목록의 메모리 사용과 불필요한 재다운로드를 줄였습니다. Android는 여러 주소를 추가하거나 다시 받을 때 한 번에 저장하고, 바뀐 항목만 화면에 반영합니다.",
   "windows": {
-    "version": "10.0.0",
-    "asset": "PawDownloader-Windows-x64-v10.0.0-update.zip",
-    "sha256": "bbb453271c649583f7488a3294a8c877668f1d30d081dfe8e0eb7d221eac1962",
-    "size": 133960
+    "version": "10.0.1",
+    "asset": "PawDownloader-Windows-x64-v10.0.1-update.zip",
+    "sha256": "73910f2c6d36bbe203f617819f9653511416f15d5f889ce4e9b7a2483b059582",
+    "size": 137406
   },
   "android": {
-    "version": "1.1.0",
-    "versionCode": 2,
-    "asset": "PawDownloader-Android-arm64-v1.1.0.apk",
-    "sha256": "49fc669e87d4b02796a4f45fd90355a8642fdf46349154217a5aa3e0e90b68e5",
-    "size": 67012922
+    "version": "1.1.1",
+    "asset": "PawDownloader-Android-arm64-v1.1.1.apk",
+    "sha256": "aeeb320f9569c0a8f993bae0535eb451b160cff4c4eaa854f2d4624f12b0c336",
+    "size": 67012922,
+    "versionCode": 3
   }
 }
